@@ -1,0 +1,123 @@
+.bir{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bir img{
+    margin-left: 130px;
+}
+
+.bir button{
+    margin-right: 130px;
+    width: 167px;
+    height: 56px;
+    color: #fff;
+    border-radius: 28px;
+    background-color: #13183F;
+    font-size: 18px;
+}
+
+.max{
+    font-weight: bold;
+    color: #13183F;
+    font-size: 56px;
+}
+
+.au{
+    color: #83869A;
+    font-size: 18px;
+}
+
+.bu{
+    color: #fff;
+    background: linear-gradient(90deg, #FF6F48, #F02AA6);
+    border: none;
+    font-size: 18px;
+    border-radius: 31.5px;
+    height: 63px;
+    width: 167px;
+}
+
+.kata{
+    margin-top: 150px;
+    justify-content: space-between;
+    display: flex;
+}
+
+.div {
+    margin-left: 120px;
+}
+
+.divx{
+    margin-top: -240px;
+}
+
+.iki{
+    border-radius: 15px;
+    width: 330px;
+    height: 300px;
+    background: linear-gradient(90deg, #FF6F48, #F02AA6);
+}
+
+.uch{
+    padding-top: 50px;
+    margin-left: 30px;
+    font-weight: bold;
+    font-size: 32px;
+    color: #fff;
+}
+
+.tur{
+    font-weight: bold;
+    font-size: 24px;
+    color: #000;
+}
+
+.besh{
+    color: #83869A;
+}
+
+.get{
+    color: #F74780;
+    font-size: 18px;
+}
+
+.enga{
+    justify-content: space-around;
+    display: flex;
+}
+
+.uchh img{
+    margin-top: -30px;
+}
+
+.kota{
+    display: flex;
+    justify-content: space-around;
+}
+
+.skl{
+    margin-left: 150px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.tag{
+    justify-content: space-between;
+    background-color: #13183F;
+    display: flex;
+}
+
+.but{
+    margin-right: 150px;
+    color: #fff;
+    background: linear-gradient(90deg, #FF6F48, #F02AA6);
+    border: none;
+    font-size: 18px;
+    border-radius: 31.5px;
+    height: 63px;
+    width: 167px;
+    margin-top: 15px;
+}
